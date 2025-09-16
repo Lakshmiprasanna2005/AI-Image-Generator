@@ -1,0 +1,141 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #121212;
+    color: white;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+.ai-image-generator {
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+    align-items: center;
+    margin-top: 80px;
+    margin-bottom: 20px;
+    gap: 30px;
+}
+
+h1 {
+    font-size: 70px;
+    font-weight: 500;
+    padding-bottom: 30px;
+}
+
+h1 span {
+    color: palevioletred;
+    font-weight: 600;
+}
+
+
+.ai-image-generator {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    margin-top: 50px;
+}
+
+#imageContainer img {
+    width: 512px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+}
+
+.search-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+#textInput {
+    width: 600px;
+    height: 50px;
+    background: transparent;
+    border: none;
+    outline: none;
+    font-size: 18px;
+    color: white;
+    padding-left: 20px;
+    border-radius: 50px;
+}
+
+#GenerateBtn {
+    width: 200px;
+    height: 50px;
+    font-size: 18px;
+    border-radius: 50px;
+    background: #DE1B89;
+    cursor: pointer;
+    border: none;
+}
+
+
+#textInput::placeholder {
+    color: #999;
+}
+
+#GenerateBtn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 300px;
+    height: 85px;
+    font-size: 20px;
+    border-radius: 50px;
+    background: #DE1B89;
+    cursor: pointer;
+    border: none;
+}
+
+#GenerateBtn:hover {
+    background: #c2187b;
+}
+
+#imageContainer button {
+    width: 300px;
+    height: 50px;
+    font-size: 18px;
+    border-radius: 50px;
+    background: #1F3540;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+#imageContainer button:hover {
+    background: #333;
+}
+.search-box {
+    display: flex;
+    justify-content: center;  /* centers the input and button horizontally */
+    align-items: center;      /* vertically centers them */
+    gap: 20px;                /* space between input and button */
+    margin-top: 20px;
+}
+
+#textInput {
+    width: 600px;
+    height: 50px;
+    background: transparent;
+    border: none;
+    outline: none;
+    font-size: 18px;
+    color: white;
+    padding-left: 20px;
+    border-radius: 50px;
+}
+
+h1 {
+    font-size: 70px;
+    font-weight: 500;
+    padding-bottom: 30px;
+    text-align: center;
+}
+
+h1 span {
+    color: palevioletred;
+    font-weight: 600;
+}
